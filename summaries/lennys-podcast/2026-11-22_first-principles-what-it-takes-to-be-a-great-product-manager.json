@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "guid": "substack:post:224503136",
+  "show": "Lenny's Podcast",
+  "show_slug": "lennys-podcast",
+  "episode_title": "First principles: What it takes to be a great product manager in the AI era | Sherif Mansour",
+  "published": "2026-11-22T13:31:53+00:00",
+  "audio_url": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/224503136/a2f7e117fcf7ec2ae00455ff775d2c34.mp3",
+  "episode_url": "https://www.lennysnewsletter.com/p/first-principles-what-it-takes-to",
+  "artwork_url": "https://substackcdn.com/feed/podcast/10845/post/224503136/2ee7ee50fcbca9fa149aa1f99a98c29c.jpg",
+  "description_html": "<p><strong>Sherif Mansour</strong> is Head of AI and Product Craft at Atlassian (the company behind Jira and Confluence), where he has spent 17 years building and scaling some of the most successful enterprise products in history. He joined Atlassian as its first PM on Confluence, eventually becoming its first Distinguished PM, and now leads both the craft of product management across the company and Atlassian\u2019s AI product strategy.</p><p></p><p><strong>We discuss:</strong></p><p>1. Why a PM\u2019s #1 job is to build a \u201cshared brain\u201d</p><p>2. The artist, the scientist, and the GM: three types of PM, and how to tell which one you are</p><p>3. Why PM roles are growing fastest in the AI era</p><p>4 Why Atlassian is hiring more juniors than ever</p><p>5. The most common mistake new PM managers make</p><p>\u2014</p><p><strong>Brought to you by:</strong></p><p><a href=\"https://workos.com/lenny\" target=\"_blank\"><strong>WorkOS</strong></a>\u2014Make your app enterprise-ready, with SSO, SCIM, RBAC, and more</p><p><a href=\"https://getdx.com/?utm_source=lenny&#38;utm_medium=sponsorship&#38;utm_campaign=q42026\" target=\"_blank\"><strong>DX</strong></a>\u2014Engineering intelligence for the AI era</p><p>\u2014</p><p><strong>Episode transcript: </strong><a href=\"https://www.lennysnewsletter.com/p/first-principles-what-it-takes-to\" target=\"_blank\">https://www.lennysnewsletter.com/p/first-principles-what-it-takes-to</a></p><p>\u2014</p><p><strong>Archive of all Lenny's Podcast transcripts:</strong> <a href=\"https://www.dropbox.com/scl/fo/yxi4s2w998p1gvtpu4193/AMdNPR8AOw0lMklwtnC0TrQ?rlkey=j06x0nipoti519e0xgm23zsn9&#38;st=ahz0fj11&#38;dl=0\" target=\"_blank\">https://www.dropbox.com/scl/fo/yxi4s2w998p1gvtpu4193/AMdNPR8AOw0lMklwtnC0TrQ?rlkey=j06x0nipoti519e0xgm23zsn9&amp;st=ahz0fj11&amp;dl=0</a></p><p>\u2014</p><p><strong>Highlights:</strong> <a href=\"https://lennyspodcast.com/mostreplayedmoments\" target=\"_blank\">https://lennyspodcast.com/mostreplayedmoments</a></p><p>\u2014</p><p><strong>Where to find Sherif Mansour:</strong></p><p>\u2022 X: <a href=\"https://x.com/sherifmansour\" target=\"_blank\">https://x.com/sherifmansour</a></p><p>\u2022 LinkedIn: <a href=\"https://www.linkedin.com/in/sherifmansour\" target=\"_blank\">https://www.linkedin.com/in/sherifmansour</a></p><p>\u2022 Medium: <a href=\"https://sherifmansour.medium.com\" target=\"_blank\">https://sherifmansour.medium.com</a></p><p>\u2022 YouTube: <a href=\"https://www.youtube.com/@sherifmansour8057\" target=\"_blank\">https://www.youtube.com/@sherifmansour8057</a></p><p>\u2014</p><p><strong>Where to find Lenny:</strong></p><p>\u2022 Newsletter: <a href=\"https://www.lennysnewsletter.com\" target=\"_blank\">https://www.lennysnewsletter.com</a></p><p>\u2022 X: <a href=\"https://twitter.com/lennysan\" target=\"_blank\">https://twitter.com/lennysan</a></p><p>\u2022 LinkedIn: <a href=\"https://www.linkedin.com/in/lennyrachitsky/\" target=\"_blank\">https://www.linkedin.com/in/lennyrachitsky/</a></p><p>\u2014</p><p><strong>In this episode, we cover:</strong></p><p>(00:00) Teaser</p><p>(01:24) What makes a great PM</p><p>(04:17) Why your job is to fill context gaps, not make decisions</p><p>(07:10) Examples of context-sharing done well and done poorly</p><p>(11:25) The GM/scientist/artist PM triangle</p><p>(12:38) How to use the triangle in hiring and calibration</p><p>(15:01) You don\u2019t need to be great at everything</p><p>(18:09) Career coaching: early-career unlocks</p><p>(21:14) Career coaching: senior PM and manager unlocks</p><p>(22:19) Why PMs are thriving in the AI era</p><p>(23:42) Atlassian\u2019s AI builder experiment\u2014and what it revealed</p><p>(25:01) Why throughput is no longer the bottleneck; direction is</p><p>(28:48) What PMs should actually be doing with AI</p><p>(31:04) What\u2019s trending up and down in PM hiring</p><p>(32:44) The case for hiring more juniors in an AI world</p><p>(38:07) How to spot the artist streak early in candidates</p><p>(46:05) When starting with the solution is the right move</p><p>(52:42) Why \u201cbolting AI on\u201d is often the right product strategy</p><p>(56:01) The importance of nuance over hot takes</p><p>(01:01:31) Why managers still matter</p><p>(01:02:42) The most common mistake new PM managers make</p><p>(01:04:05) How to work with visionary founders and strong stakeholders</p><p>(01:07:12) When you disagree: a framework for transparency</p><p>(01:10:51) Final thoughts</p><p>(01:11:37) Lightning round</p><p>\u2014</p><p><strong>Referenced:</strong></p><p>\u2022 Atlassian: <a href=\"https://www.atlassian.com\" target=\"_blank\">https://www.atlassian.com</a></p><p>\u2022 Jira: <a href=\"https://www.atlassian.com/software/jira\" target=\"_blank\">https://www.atlassian.com/software/jira</a></p><p>\u2022 Confluence: <a href=\"https://www.atlassian.com/software/confluence\" target=\"_blank\">https://www.atlassian.com/software/confluence</a></p><p>\u2022 Product managers make all the decisions, right?: <a href=\"https://sherifmansour.medium.com/product-managers-make-all-the-decisions-right-87ea80beb37a\" target=\"_blank\">https://sherifmansour.medium.com/product-managers-make-all-the-decisions-right-87ea80beb37a</a></p><p>\u2022 Joff Redfern on LinkedIn: <a href=\"https://www.linkedin.com/in/mejoff\" target=\"_blank\">https://www.linkedin.com/in/mejoff</a></p><p>\u2022 How to: Use the Product Management Craft Triangle: <a href=\"https://sherifmansour.medium.com/how-to-use-the-product-management-craft-triangle-a6048b1c9bc9\" target=\"_blank\">https://sherifmansour.medium.com/how-to-use-the-product-management-craft-triangle-a6048b1c9bc9</a></p><p>\u2022 Jamil Valliani on LinkedIn: <a href=\"https://www.linkedin.com/in/jamil-valliani-b131881\" target=\"_blank\">https://www.linkedin.com/in/jamil-valliani-b131881</a></p><p>\u2022 Mike Cannon-Brookes on LinkedIn: <a href=\"https://www.linkedin.com/in/mcannonbrookes\" target=\"_blank\">https://www.linkedin.com/in/mcannonbrookes</a></p><p>\u2022 State of the tech job market: late 2026: <a href=\"https://www.lennysnewsletter.com/p/state-of-the-tech-job-market-late\" target=\"_blank\">https://www.lennysnewsletter.com/p/state-of-the-tech-job-market-late</a></p><p>\u2022 Direct the ship, don't row it: <a href=\"https://sherifmansour.medium.com/direct-the-ship-dont-row-it-28785929626f\" target=\"_blank\">https://sherifmansour.medium.com/direct-the-ship-dont-row-it-28785929626f</a></p><p>\u2022 Balsamiq: <a href=\"https://balsamiq.com\" target=\"_blank\">https://balsamiq.com</a></p><p>\u2022 On hiring \"juniors\" in the world of AI: <a href=\"https://sherifmansour.medium.com/on-hiring-juniors-in-the-world-of-ai-b1d05843f167\" target=\"_blank\">https://sherifmansour.medium.com/on-hiring-juniors-in-the-world-of-ai-b1d05843f167</a></p><p>\u2022 Product engineers: <a href=\"https://sherifmansour.medium.com/product-engineers-f424da766871\" target=\"_blank\">https://sherifmansour.medium.com/product-engineers-f424da766871</a></p><p>\u2022 Lenny\u2019s MCP: <a href=\"https://www.lennysdata.com\" target=\"_blank\">https://www.lennysdata.com</a></p><p>\u2022 Noam Segal on LinkedIn: <a href=\"https://www.linkedin.com/in/noamsegal\" target=\"_blank\">https://www.linkedin.com/in/noamsegal</a></p><p>\u2022 Why Atlassian has dual track product management career paths and how we did it: <a href=\"https://sherifmansour.medium.com/why-atlassian-has-dual-track-product-management-career-paths-and-how-we-did-it-7276ecaa6eea\" target=\"_blank\">https://sherifmansour.medium.com/why-atlassian-has-dual-track-product-management-career-paths-and-how-we-did-it-7276ecaa6eea</a></p><p>\u2022 FlashTags: A Simple Hack for Conveying Context Without Confusion: <a href=\"https://www.onstartups.com/flashtags-a-simple-hack-for-conveying-context-without-confusion\" target=\"_blank\">https://www.onstartups.com/flashtags-a-simple-hack-for-conveying-context-without-confusion</a></p><p>\u2022 Zigging vs. zagging: How HubSpot built a $30B company | Dharmesh Shah (co-founder/CTO): <a href=\"https://www.lennysnewsletter.com/p/lessons-from-30-years-of-building\" target=\"_blank\">https://www.lennysnewsletter.com/p/lessons-from-30-years-of-building</a></p><p>\u2022 <em>Project Hail Mary</em> on Apple TV: <a href=\"https://tv.apple.com/us/movie/project-hail-mary/umc.cmc.7jxdlxvz304lj3iwhtrhbe8fv\" target=\"_blank\">https://tv.apple.com/us/movie/project-hail-mary/umc.cmc.7jxdlxvz304lj3iwhtrhbe8fv</a></p><p>\u2022 Google Maps navigation gets a powerful boost with Gemini: <a href=\"https://blog.google/products-and-platforms/products/maps/gemini-navigation-features-landmark-lens\" target=\"_blank\">https://blog.google/products-and-platforms/products/maps/gemini-navigation-features-landmark-lens</a></p><p>\u2022 100+ Atlassian T-shirts from the last 12 years: <a href=\"https://www.youtube.com/watch?v=zsE15RWZwFY\" target=\"_blank\">https://www.youtube.com/watch?v=zsE15RWZwFY</a></p><p>\u2014</p><p><strong>Recommended books:</strong></p><p>\u2022 <em>Invent and Wander: The Collected Writings of Jeff Bezos</em>: <a href=\"https://www.amazon.com/dp/1647820715\" target=\"_blank\">https://www.amazon.com/dp/1647820715</a></p><p>\u2022 <em>The Prison Healer</em>: <a href=\"https://www.amazon.com/dp/035866943X\" target=\"_blank\">https://www.amazon.com/dp/035866943X</a></p><p>\u2022 <em>On the Edge of the Dark Sea of Darkness</em> (The Wingfeather Saga, Book 1): <a href=\"https://www.amazon.com/clp/0525653562\" target=\"_blank\">https://www.amazon.com/clp/0525653562</a></p><p>\u2014</p><p>Production and marketing by <a href=\"https://penname.co/\" target=\"_blank\">https://penname.co/</a>. For inquiries about sponsoring the podcast, email <a href=\"mailto:podcast@lennyrachitsky.com\" target=\"_blank\">podcast@lennyrachitsky.com</a>.</p><p>\u2014</p><p><em>Lenny may be an investor in the companies discussed.</em></p> <br /><br />To hear more, visit <a href=\"https://www.lennysnewsletter.com?utm_medium=podcast&#38;utm_campaign=show-notes-no-free-preview-language\">www.lennysnewsletter.com</a>",
+  "duration_seconds": 4898,
+  "transcript_path": "transcripts/lennys-podcast/2026-11-22_first-principles-what-it-takes-to-be-a-great-product-manager.txt",
+  "transcription_source": "feed",
+  "summary_model": "gpt-5.6-luna",
+  "prompt_version": "v5",
+  "generated_at": "2026-11-26T01:08:14+00:00",
+  "summary": {
+    "overview": "Sherif Mansour, Atlassian\u2019s head of AI and product craft, argues that great product management is primarily about filling context gaps and increasing the team\u2019s decision-making velocity\u2014not making every decision or personally shipping code. The conversation explores how AI changes PM work, why specialization and diverse teams still matter, how to develop and hire PMs, and why product advice needs to be applied with context and nuance.",
+    "takeaways": [
+      {
+        "heading": "Build a shared brain",
+        "detail": "In medium and large organizations, PMs should build shared context across customer, product and market, and business domains. Their job is to help engineers, designers, and other teammates make good decisions independently rather than keeping all the context and decisions centralized."
+      },
+      {
+        "heading": "Leave the backlog",
+        "detail": "Sherif tells PMs to \u201crun away from your backlog\u201d and ask why they believe one card matters more than another. The goal is to identify the context gap and give the team enough information to make those prioritization decisions themselves."
+      },
+      {
+        "heading": "Create shared context",
+        "detail": "PMs should involve engineers and cross-functional partners directly in customer interviews, visioning, market analysis, customer events, and experimentation with AI tools. Direct participation creates stronger empathy and better judgment than handing people summaries or finished designs."
+      },
+      {
+        "heading": "PMs influence, not command",
+        "detail": "PMs should strive to operate as equals without additional formal power, influencing through context and conviction. The strongest model is not handing over a specification, but aligning the team around a vision so engineers can suggest solutions and become \u201cmini product managers\u201d in their areas."
+      },
+      {
+        "heading": "Three PM archetypes",
+        "detail": "Sherif describes the PMcraft triangle: general managers focus on business, market size, profit, and revenue; scientists use hypotheses, experimentation, and metrics; artists lead through vision, intuition, and experience. Teams should choose the archetype that fits the work rather than simply adding another PM."
+      },
+      {
+        "heading": "Play to strengths",
+        "detail": "PMs do not need to excel equally in every category. Sherif recommends discovering natural strengths, running toward them, openly acknowledging weaknesses, and building complementary teams; he describes himself as an artist PM who partners effectively with someone strong in his weaker areas."
+      },
+      {
+        "heading": "Career opportunities",
+        "detail": "Leaders can accelerate people by giving them deliberately chosen opportunities just above their current level and aligned with their strengths. Individuals should study the projects where they received especially positive feedback, identify what made them effective, and ask their managers for similar opportunities."
+      },
+      {
+        "heading": "AI increases direction\u2019s value",
+        "detail": "Atlassian tested teams where everyone acted as an AI builder, with no PM or designer. Initial throughput rose, but after about a month the teams returned to their traditional roles because \u201cthroughput\u2019s not our problem. Direction\u2019s our problem.\u201d"
+      },
+      {
+        "heading": "AI and PM responsibilities",
+        "detail": "Sherif\u2019s framework is to identify the team\u2019s context gap first, then ask whether AI can help close it. AI may support customer analysis, vision clarification, or research, but shipping production code is rarely the bottleneck in established organizations; startups and zero-to-one teams are different."
+      },
+      {
+        "heading": "Specialization still matters",
+        "detail": "AI amplifies strengths and weaknesses, and access to a prototyping tool does not make someone an expert solution designer. PMs, designers, engineers, and other specialists still contribute distinct knowledge, taste, and quality judgment."
+      },
+      {
+        "heading": "Hiring in the AI era",
+        "detail": "Sherif sees demand rising for experience-led, artist-type PMs, people who bring new AI-enabled ways of working, and juniors who have not had to unlearn older workflows. Juniors tend to adopt more new tools, while seniors tend to extract better quality and productivity from the tools they already use, making complementary teams especially valuable."
+      },
+      {
+        "heading": "Managers and ICs",
+        "detail": "PMs do not need to become managers to participate in executive-level strategy. Atlassian supports dual career paths, and people may move between individual-contributor and management roles depending on the work and season of their career."
+      },
+      {
+        "heading": "New manager pitfall",
+        "detail": "New managers often become too hands-off too quickly. Sherif says strong leaders create space while still entering discussions, modeling judgment, and helping teams work through outcomes rather than simply stepping away."
+      },
+      {
+        "heading": "Starting with solutions",
+        "detail": "Starting with a solution can be useful when exploring what customers are trying to do, productizing manual workarounds, or developing strategy from existing company assets. Sherif gives Rovo, Confluence Whiteboards, and agents in Jira workflows as examples, while stressing that this does not invalidate problem-first discovery."
+      },
+      {
+        "heading": "Evolve existing workflows",
+        "detail": "For established products, \u201cbolting on\u201d AI to existing workflows can be the practical path to becoming AI-native. Teams should examine both formal and informal workflows, identify where agents can add value, and help existing users move gradually from AI novice to AI native."
+      },
+      {
+        "heading": "Work with executives",
+        "detail": "When a visionary leader appears to be several chapters ahead, PMs should first fill the context gap and understand how the leader reached the conclusion. If they still disagree, they should state their case, clarify who owns the decision, present both sides to the team, and transparently explain the chosen trade-off."
+      },
+      {
+        "heading": "Create opportunities",
+        "detail": "Sherif closes by urging listeners to remember that someone else created opportunities for them and to identify whom they can champion. He also emphasizes separating personal identity from job identity and maintaining relationships and activities outside technology work."
+      }
+    ],
+    "quotes": [
+      {
+        "text": "The largest, most important part of their job is they're literally filling context.",
+        "speaker": "Sherif Mansour"
+      },
+      {
+        "text": "The best PMs are the ones that are thinking about building a shared brain at any scale, product or software team.",
+        "speaker": "Sherif Mansour"
+      },
+      {
+        "text": "Your job is to stay away from the Jira backlog.",
+        "speaker": "Sherif Mansour"
+      },
+      {
+        "text": "PMs own decision-making velocity.",
+        "speaker": "Sherif Mansour"
+      },
+      {
+        "text": "We realize throughput's not our problem. Direction's our problem.",
+        "speaker": "Sherif Mansour"
+      },
+      {
+        "text": "AI is really good at amplifying your strengths and equally it amplifies your weaknesses.",
+        "speaker": "Sherif Mansour"
+      },
+      {
+        "text": "Don't throw bodies at the problem.",
+        "speaker": "Sherif Mansour"
+      },
+      {
+        "text": "You should do career discovery.",
+        "speaker": "Sherif Mansour"
+      },
+      {
+        "text": "The only people that will remember that you worked late are your kids.",
+        "speaker": "Lenny Rachitsky"
+      },
+      {
+        "text": "Be the person that asks the nuance questions.",
+        "speaker": "Sherif Mansour"
+      }
+    ],
+    "resources": [
+      {
+        "name": "The Prison Healer",
+        "kind": "book"
+      },
+      {
+        "name": "The Winged Feather Saga",
+        "kind": "book"
+      },
+      {
+        "name": "The Bible",
+        "kind": "book"
+      },
+      {
+        "name": "Project Hail Mary",
+        "kind": "book"
+      },
+      {
+        "name": "Jira",
+        "kind": "product"
+      },
+      {
+        "name": "Confluence",
+        "kind": "product"
+      },
+      {
+        "name": "Confluence Whiteboards",
+        "kind": "product"
+      },
+      {
+        "name": "Rovo Chat",
+        "kind": "product"
+      },
+      {
+        "name": "Rovo agents",
+        "kind": "tool"
+      },
+      {
+        "name": "Google Maps with Gemini",
+        "kind": "product"
+      },
+      {
+        "name": "Balsamiq",
+        "kind": "tool"
+      },
+      {
+        "name": "FigJam",
+        "kind": "product"
+      },
+      {
+        "name": "Lenny\u2019s Podcast",
+        "kind": "show"
+      },
+      {
+        "name": "Lenny\u2019s Data",
+        "kind": "tool"
+      },
+      {
+        "name": "WorkOS",
+        "kind": "company"
+      },
+      {
+        "name": "DX",
+        "kind": "company"
+      },
+      {
+        "name": "Loom",
+        "kind": "tool"
+      },
+      {
+        "name": "GitLab",
+        "kind": "company"
+      }
+    ]
+  }
+}
