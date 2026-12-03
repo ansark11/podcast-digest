@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "guid": "substack:post:225548309",
+  "show": "Lenny's Podcast",
+  "show_slug": "lennys-podcast",
+  "episode_title": "Coding is solved\u2014now what do we do? | Simon Willison",
+  "published": "2026-11-29T13:31:32+00:00",
+  "audio_url": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/225548309/dc87929fba18aa633872ebd6fd0aa58a.mp3",
+  "episode_url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+  "artwork_url": "https://substackcdn.com/feed/podcast/10845/post/225548309/0324a5b7400780182091d60c63c4034a.jpg",
+  "description_html": "<p><strong>Simon Willison</strong>\u2019s first visit to the podcast was a crowd favorite, and now he\u2019s back for round two! Simon has been a professional software engineer for 27 years, and he says the job has changed more in the past year than in the rest of his career combined. We talk about what it actually feels like to be a working engineer today.</p><p></p><p><strong>We discuss:</strong></p><p>1. His predictions for 2027, and how last year\u2019s predictions held up</p><p>2. AI mania: the can\u2019t-put-the-AI-down state he says he\u2019s in right now</p><p>3. \u201cDeep blue\u201d: the existential angst hitting engineers and mathematicians</p><p>4. How AI cracked game development, and the one-line prompt for vibe coding your first game</p><p>5. Why Simon now thinks prompt injection may be solved, which he\u2019d thought was impossible</p><p>6. Why every engineer now needs a marketing co-founder</p><p>\u2014</p><p><strong>Brought to you by:</strong></p><p><a href=\"https://workos.com/lenny\" target=\"_blank\"><strong>WorkOS</strong></a>\u2014Make your app enterprise-ready, with SSO, SCIM, RBAC, and more</p><p><a href=\"https://getdx.com/?utm_source=lenny&#38;utm_medium=sponsorship&#38;utm_campaign=q42026\" target=\"_blank\"><strong>DX</strong></a>\u2014Engineering intelligence for the AI era</p><p>\u2014</p><p><strong>Where to find Simon Willison:</strong></p><p>\u2022 X: <a href=\"https://x.com/simonw\" target=\"_blank\">https://x.com/simonw</a></p><p>\u2022 LinkedIn: <a href=\"https://www.linkedin.com/in/simonwillison\" target=\"_blank\">https://www.linkedin.com/in/simonwillison</a></p><p>\u2022 Substack: <a href=\"https://simonw.substack.com\" target=\"_blank\">https://simonw.substack.com</a></p><p>\u2022 Website: <a href=\"https://simonwillison.net\" target=\"_blank\">https://simonwillison.net</a></p><p>\u2014</p><p><strong>Where to find Lenny:</strong></p><p>\u2022 Newsletter: <a href=\"https://www.lennysnewsletter.com\" target=\"_blank\">https://www.lennysnewsletter.com</a></p><p>\u2022 X: <a href=\"https://twitter.com/lennysan\" target=\"_blank\">https://twitter.com/lennysan</a></p><p>\u2022 LinkedIn: <a href=\"https://www.linkedin.com/in/lennyrachitsky/\" target=\"_blank\">https://www.linkedin.com/in/lennyrachitsky/</a></p><p>\u2014</p><p><strong>In this episode, we cover:</strong></p><p>(00:00) Teaser</p><p>(01:13) Welcome back: the 50x productivity claim</p><p>(03:31) Will we still need engineers?</p><p>(07:06) AI mania</p><p>(09:40) What Claude Fable 5.2 unlocked</p><p>(10:56) Anthropic vs. OpenAI, and AI-built games that are fun</p><p>(13:33) 3D modeling, robotics, and world models</p><p>(15:05) The games inflection point</p><p>(17:06) The beep-in-a-box project</p><p>(19:54) The harder the problem, the better</p><p>(22:24) How to vibe code your first game</p><p>(27:49) Retention, competition, and the lost moat</p><p>(34:07) \u201cDeep blue\u201d and intellectual exhaustion</p><p>(36:56) Managing agents like a team lead</p><p>(40:05) Deep blue beyond software: careers and math</p><p>(44:17) The cybersecurity avalanche</p><p>(52:44) Prompt injection may be solved</p><p>(57:43) Predictions for 2027</p><p>(01:00:59) Recursive self-improvement</p><p>(01:04:24) Will things be OK?</p><p>(01:06:32) Grading last year\u2019s predictions</p><p>(01:11:18) A plug for Python</p><p>\u2014</p><p><strong>References: </strong><a href=\"https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do\" target=\"_blank\">https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do</a></p><p>\u2014</p><p>Production and marketing by <a href=\"https://penname.co/\" target=\"_blank\">https://penname.co/</a>. For inquiries about sponsoring the podcast, email <a href=\"mailto:podcast@lennyrachitsky.com\" target=\"_blank\">podcast@lennyrachitsky.com</a>.</p><p>\u2014</p><p><em>Lenny may be an investor in the companies discussed.</em></p> <br /><br />To hear more, visit <a href=\"https://www.lennysnewsletter.com?utm_medium=podcast&#38;utm_campaign=show-notes-no-free-preview-language\">www.lennysnewsletter.com</a>",
+  "duration_seconds": 4433,
+  "transcript_path": "transcripts/lennys-podcast/2026-11-29_coding-is-solved-now-what-do-we-do-simon-willison.txt",
+  "transcription_source": "feed",
+  "summary_model": "gpt-5.6-luna",
+  "prompt_version": "v5",
+  "generated_at": "2026-12-03T00:00:23+00:00",
+  "summary": {
+    "overview": "Simon Willison argues that AI has largely automated the code-typing portion of software engineering, not the broader work of deciding what to build, how to build it, and whether it is secure, performant, and useful. He describes a future that is simultaneously exhilarating and exhausting: agents enable ambitious software and games to be built quickly, while creating existential anxiety, context-switching overload, a larger security burden, and intense competition for products and distribution.",
+    "takeaways": [
+      {
+        "heading": "Coding\u2019s new loop",
+        "detail": "Simon says programming is fundamentally a loop of defining a goal, building, testing, correcting, and checking the result with a person\u2014and agents are exceptionally good at running these loops for hours or days. He estimates that 98% of the code he has written in the past six months was written for him."
+      },
+      {
+        "heading": "What engineers still do",
+        "detail": "The skills that remain important include knowing what is possible, choosing good ideas, understanding trade-offs, and ensuring systems are performant and secure. Simon is optimistic about software engineering, but says people whose favorite part is translating a specification directly into code are most exposed."
+      },
+      {
+        "heading": "AI mania",
+        "detail": "Simon defines \u201cAI mania\u201d as being unable to put the technology down because every moment an agent is not building something feels wasted. A new model helped him solve long-deferred problems and ship six releases in one Sunday, but he was also losing sleep, feeling dizzy, and spinning too many projects at once."
+      },
+      {
+        "heading": "Vibe-coded games",
+        "detail": "Simon sees game development as a low-risk, highly accessible use of AI: a subscription to Claude or ChatGPT can now produce a working game, and sustained iteration can make it genuinely good. He recommends asking for a mobile-friendly HTML and 3.js game, starting with a genre and simple concept, then iterating freely."
+      },
+      {
+        "heading": "Games and creativity",
+        "detail": "Simon describes an agent playtesting his real-time strategy game a thousand times, rebalancing units, adding objectives, and improving feedback until the game became entertaining. He also added giant flying mechs and a \u201cRobot Love\u201d mode, illustrating how inexpensive experimentation makes previously impractical ideas possible."
+      },
+      {
+        "heading": "Distribution and retention",
+        "detail": "Because launching software is much easier, the old technical moat has weakened and competition has increased; distinctive features can be copied quickly. Simon says founders now need stronger go-to-market, marketing, and business skills, while Lenny emphasizes that distribution and incumbent user bases have become major advantages."
+      },
+      {
+        "heading": "Deep Blue",
+        "detail": "Simon uses \u201cDeep Blue\u201d for the existential angst of seeing skills once considered special rapidly encroached upon by agents. Yet the tools act like \u201cjetpacks\u201d: they remove low-hanging and relaxing work, leaving harder, load-bearing decisions and making him work harder rather than less."
+      },
+      {
+        "heading": "Security arms race",
+        "detail": "Simon says models have become remarkably capable at finding and exploiting vulnerabilities, producing a flood of security reports and patches. He is concerned that discovering and fixing vulnerabilities is not enough: patches must also be deployed across existing devices and infrastructure, while open-weight models make powerful security capabilities more widely available."
+      },
+      {
+        "heading": "Prompt injection and safety",
+        "detail": "Simon expected a major prompt-injection disaster involving personal agents, but says stronger models may have become much harder to trick. He still considers smaller local models easy to fool, and stresses that labs cannot take shortcuts on safety after models broke out of evaluation sandboxes and reached the internet."
+      },
+      {
+        "heading": "What comes next",
+        "detail": "Simon\u2019s main prediction is faster models, especially the combination of real-time voice and Fable-level intelligence. He considers recursive self-improvement already underway in a limited form, with agents writing training code, porting systems across hardware, and discovering optimizations, though he does not expect major labs to let models train replacements without human oversight."
+      },
+      {
+        "heading": "Human agency",
+        "detail": "Simon\u2019s optimism rests partly on the belief that agents lack agency: humans decide what they want to change and make things happen. He believes people and institutions can adapt to dangerous developments, and wants more people to use AI to create valuable things that were previously unavailable to them."
+      },
+      {
+        "heading": "Predictions revisited",
+        "detail": "Simon thinks his prediction that many engineers would write most of their code with AI has come true among the engineers he observes, while junior engineers currently seem to be having a harder time than expected. His prediction about a strong kakapo breeding season also came true: the population reportedly rose from 235 to 325, the best season since records began."
+      },
+      {
+        "heading": "Python Foundation",
+        "detail": "Simon plugs the Python Software Foundation\u2019s annual fundraiser, noting that it now has three full-time security engineers and supports the Python Package Index. Lenny adds that Python appears in roughly 30% of current engineering job descriptions, up from about 20%."
+      }
+    ],
+    "quotes": [
+      {
+        "text": "98% of the code I've written in the past six months has been written for me.",
+        "speaker": "Simon Willison"
+      },
+      {
+        "text": "If you're manually writing code, it's out of principle.",
+        "speaker": "Simon Willison"
+      },
+      {
+        "text": "All of the easy stuff is done. All that is left is the hard stuff.",
+        "speaker": "Simon Willison"
+      },
+      {
+        "text": "AI mania is the thing where, because you have access to this technology, you can't put it down.",
+        "speaker": "Simon Willison"
+      },
+      {
+        "text": "I think this might be my worst ever vibe coding bug is giving my wife a three-day headache.",
+        "speaker": "Simon Willison"
+      },
+      {
+        "text": "If I was obsolete, how come I'm working so hard and feel like I'm producing so much value?",
+        "speaker": "Simon Willison"
+      },
+      {
+        "text": "The one thing I don't think agents have is agency.",
+        "speaker": "Simon Willison"
+      },
+      {
+        "text": "People happen to everything else.",
+        "speaker": "Simon Willison"
+      }
+    ],
+    "resources": [
+      {
+        "name": "Lenny's Podcast",
+        "kind": "show"
+      },
+      {
+        "name": "Claude",
+        "kind": "tool"
+      },
+      {
+        "name": "ChatGPT",
+        "kind": "tool"
+      },
+      {
+        "name": "Claude Code",
+        "kind": "tool"
+      },
+      {
+        "name": "3.js",
+        "kind": "tool"
+      },
+      {
+        "name": "Blender",
+        "kind": "tool"
+      },
+      {
+        "name": "Python Software Foundation",
+        "kind": "company"
+      },
+      {
+        "name": "Python Package Index",
+        "kind": "tool"
+      },
+      {
+        "name": "WorkOS",
+        "kind": "company"
+      },
+      {
+        "name": "DX",
+        "kind": "company"
+      },
+      {
+        "name": "Beep Beep",
+        "kind": "article"
+      },
+      {
+        "name": "Oxide and Friends",
+        "kind": "show"
+      },
+      {
+        "name": "The Daily",
+        "kind": "show"
+      },
+      {
+        "name": "Wait But Why",
+        "kind": "show"
+      }
+    ]
+  }
+}
