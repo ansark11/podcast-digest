@@ -9,3 +9,7 @@ __pycache__/
 
 .claude/settings.local.json
 CLAUDE.local.md
+
+# Transcripts are the shows' content, not ours: they live in a shared folder
+# outside the repo (see TRANSCRIPTS_DIR in scripts/podcast_digest.py).
+/transcripts/

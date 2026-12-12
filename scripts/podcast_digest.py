@@ -6,18 +6,20 @@ last LOOKBACK_DAYS that don't have a summary yet. If a feed publishes a
 usable Podcasting 2.0 <podcast:transcript> tag, that's used directly;
 otherwise audio is downloaded and transcribed with OpenAI's
 gpt-transcribe. Each transcript is summarized with GPT-5.6 Luna. Runs
-weekly on GitHub Actions (see .github/workflows/podcast-digest.yml); the
-committed summaries are what the web app shows.
+weekly on this Mac via launchd (see scripts/scheduler/); the committed
+summaries are what the web app shows.
 
-Each processed episode produces two committed files, one per episode:
+Each processed episode produces two files, one per episode:
   summaries/<show>/<date>_<slug>.json   structured summary + episode metadata
-                                        (what the web app reads)
-  transcripts/<show>/<date>_<slug>.txt  the source transcript
+                                        (committed; what the web app reads)
+  <TRANSCRIPTS_DIR>/<show>/<date>_<slug>.txt
+                                        the source transcript (not committed:
+                                        it's the show's content, not ours)
 Re-processing an episode overwrites its files (matched by guid), so there
 is only ever one summary per episode. Experimental re-summaries for evals
 live separately under evals/ (see scripts/evals/).
 
-Required environment variables (set as a GitHub Actions secret):
+Required environment variables (in .env):
   OPENAI_API_KEY       - OpenAI API key (transcription and summarization)
 """
 
@@ -44,7 +46,21 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 load_dotenv(BASE_DIR / ".env")
 SHOWS_FILE = BASE_DIR / "config" / "shows.json"
 SUMMARIES_DIR = BASE_DIR / "summaries"
-TRANSCRIPTS_DIR = BASE_DIR / "transcripts"
+# Transcripts are the shows' content, so they stay out of git. They live in
+# one shared folder outside the repo, used by both your working copy and the
+# weekly job's clone (background jobs can't read ~/Documents, so it isn't in
+# there). Override with TRANSCRIPTS_DIR in .env.
+TRANSCRIPTS_DIR = Path(
+    os.environ.get("TRANSCRIPTS_DIR")
+    or Path.home() / "Library" / "Application Support" / "podcast-digest" / "transcripts"
+).expanduser()
+
+
+def transcript_file(transcript_path):
+    """Map a summary's transcript_path ("transcripts/<show>/<file>.txt") to the
+    file in TRANSCRIPTS_DIR."""
+    return TRANSCRIPTS_DIR / Path(transcript_path).relative_to("transcripts")
+
 # Paid-for audio transcripts whose summary step hasn't succeeded yet, so a
 # retry doesn't transcribe again. Gitignored; an entry is removed once its
 # episode is saved.
@@ -484,7 +500,7 @@ def save_episode_outputs(show_name, episode, transcript, summary, transcription_
 
     record = build_summary_record(
         show_name, episode, summary, transcription_source,
-        str(transcript_path.relative_to(BASE_DIR)),
+        str(Path("transcripts") / show_slug / transcript_path.name),
     )
     save_json(summary_path, record)
     print(f"  Saved {summary_path.relative_to(BASE_DIR)}")

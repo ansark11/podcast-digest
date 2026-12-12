@@ -5,6 +5,8 @@
 # without extra macOS permissions:
 #   ~/Library/Application Support/podcast-digest/repo   the job's own clone of main
 #   ~/Library/Application Support/podcast-digest/venv   its Python environment
+#   ~/Library/Application Support/podcast-digest/transcripts
+#                                    transcripts, shared with your working copy
 #   ~/Library/Logs/podcast-digest/run.log               output of every run
 #
 # Safe to re-run: it refreshes .env, dependencies and the launchd job.
@@ -23,6 +25,15 @@ PYTHON="${PYTHON:-/opt/homebrew/bin/python3}"
 [ -f "$SRC/.env" ] || { echo "Missing $SRC/.env (it needs OPENAI_API_KEY)"; exit 1; }
 command -v ffmpeg >/dev/null || [ -x /opt/homebrew/bin/ffmpeg ] || { echo "ffmpeg not found: brew install ffmpeg"; exit 1; }
 mkdir -p "$APP" "$LOGS" "$HOME/Library/LaunchAgents"
+
+# Shared transcripts folder, used by this job and your working copy (see
+# TRANSCRIPTS_DIR in podcast_digest.py). Transcripts used to be committed, so
+# copy over any the working copy still has that the shared folder doesn't.
+TRANSCRIPTS="$APP/transcripts"
+mkdir -p "$TRANSCRIPTS"
+if [ -d "$SRC/transcripts" ]; then
+  rsync -a --ignore-existing "$SRC/transcripts/" "$TRANSCRIPTS/"
+fi
 
 if [ ! -d "$REPO/.git" ]; then
   git clone -q --branch main "$(git -C "$SRC" remote get-url origin)" "$REPO"

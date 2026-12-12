@@ -1,5 +1,5 @@
 """
-Backfill: summarize past episodes into summaries/ (and transcripts/),
+Backfill: summarize past episodes into summaries/ (and the shared transcripts folder),
 including ones older than the weekly run's lookback window. Use it to
 populate the app with older episodes, or to give the eval tooling more
 source material.

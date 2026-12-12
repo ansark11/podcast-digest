@@ -3,8 +3,8 @@ Re-summarize episodes with the current build_summary_prompt, without
 re-transcribing, to A/B test a prompt change against the exact same source
 material.
 
-Sources are the committed production files: every summaries/<show>/*.json
-and its transcript under transcripts/. Output goes ONLY to evals/runs/<tag>/,
+Sources are the production files: every summaries/<show>/*.json and its
+transcript in the shared transcripts folder (podcast_digest.TRANSCRIPTS_DIR). Output goes ONLY to evals/runs/<tag>/,
 never to summaries/, so an experiment can't change what the app shows. To
 make a take the official one, re-run the production pipeline for it (or copy
 it over deliberately).
@@ -45,7 +45,7 @@ def main(tag, show_filter):
             print(f"Skipping (already in {tag}): {record['episode_title']}")
             continue
 
-        transcript = (pd.BASE_DIR / record["transcript_path"]).read_text()
+        transcript = pd.transcript_file(record["transcript_path"]).read_text()
         print(f"Re-summarizing [{tag}]: {record['episode_title']}")
         prompt = pd.build_summary_prompt(record["show"], record["episode_title"], transcript)
         try:

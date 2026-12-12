@@ -10,7 +10,7 @@ launchd fires then, but a run started then is frozen mid-request when the Mac
 dozes off again, so it waits for a real wake.
 
 A run: bring this clone up to date with origin/main, run podcast_digest.py,
-commit the new summaries and transcripts, and push to main (which makes
+commit the new summaries (transcripts stay in the shared folder, out of git), and push to main (which makes
 Vercel rebuild the web app). It runs from its own clone under
 ~/Library/Application Support/podcast-digest, never your working copy.
 
@@ -120,8 +120,8 @@ def push():
 
 
 def commit_outputs():
-    """Commit any new or changed summaries and transcripts. Returns the new summary paths."""
-    git("add", "summaries", "transcripts")
+    """Commit any new or changed summaries. Returns the new summary paths."""
+    git("add", "summaries")
     new = [p for p in git("diff", "--cached", "--name-only", "--diff-filter=A", "--", "summaries").splitlines() if p]
     if git("diff", "--cached", "--name-only"):
         git("commit", "-q", "-m", "Add podcast summaries")
