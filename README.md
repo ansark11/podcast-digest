@@ -37,10 +37,23 @@ Eval code stays separate from production. Eval scripts never write to `summaries
 
 ## Results
 
-On the first prompt revision, tested across 6 episodes with an earlier version of the rubric:
+Every prompt version was scored on the same 6 episodes with the current rubric (Claude Opus 5 as judge). Scores are averages out of 5.
 
-- **Issues flagged:** down from 44 to 18
-- **Average judge score:** up from 3.83 to 4.21 out of 5
+| Version | Faithfulness | Coverage | Proper nouns | Overall | Substantive topics missed |
+|---|---|---|---|---|---|
+| original | 3.83 | 1.67 | 4.50 | 3.21 | 47 (plus 2 central) |
+| reprompt | 3.83 | 2.33 | 4.17 | 3.38 | 19 |
+| v3 | 3.83 | 2.00 | 4.67 | 3.36 | 26 |
+| v4 | 4.00 | 2.00 | 4.50 | **3.40** | 27 |
+| v5 | 3.67 | 2.00 | 4.83 | 3.32 | 26 |
+
+What the eval showed:
+
+- **No hallucinations:** across all 30 summaries, the judge found no invented claims.
+- **Coverage was the main problem, and the prompt work cut it roughly in half:** substantive topics missed fell from 47 to 19-27, and missed central topics fell from 2 to 0.
+- **v4 scored highest overall** and was the only version with no substantive distortions. v5 got names right more often but introduced 3 substantive distortions, so it scores slightly lower.
+- **Coverage is still the weakest score,** because the rubric is strict by design: missing 2 substantive topics caps an episode at 2 out of 5. It's the target for the next prompt version.
+- **Caveat:** with 6 episodes per version, differences under about 0.1 are within noise.
 
 ## Design decisions
 
